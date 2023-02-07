@@ -23,5 +23,7 @@ OnlyFriends, a Facebook clone, is an online social media and social networking s
     - Users can add other users as friends from the other user's profile page
     - Users can approve or deny incoming friend requests from the 'friends' tab on the navigation bar or from the other user's profile page
 
-5. Comments
+5. Comments/Likes
+    - Users can comment or like other posts
+    - Users can delete their comment or like
 
