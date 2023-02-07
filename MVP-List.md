@@ -2,41 +2,26 @@
 
 OnlyFriends, a Facebook clone, is an online social media and social networking service where users can connect with friends, family, and other people they know. Users are able to share photos and videos, send messages, and get updates.
 
-### 1. Hosting on Heroku :: DAY 1
+## Functionality & MVPS
 
-### 2. New account creation, login, and guest/demo login :: DAY 1 - 2
+1. New account creation, login, and guest/demo login  
+    - User creation + sign up, sign in, log out  
+    - Demo login for users to try the site
 
-- User creation + sign up, sign in, log out
-- Create demo login for potential employers to try the site
+2. User Profile 
+    - Logged in users can create profiles
+    - Logged in users can edit their profile info including their bio, details, and profile picture
+    - Other users can view those profiles
 
-### 3. Profile creation :: DAY 3 - 4
+3. Posts  
+    - Users can create, edit, and delete posts which appear on their profiles
+    - All users posts appear on the main feed on the homepage
 
-- Logged in users can create profiles
-- Other users can view those profiles
+4. Friends  
+    - Users can be friends with other users
+    - Users can view a list of their friends on their profile page
+    - Users can add other users as friends from the other user's profile page
+    - Users can approve or deny incoming friend requests from the 'friends' tab on the navigation bar or from the other user's profile page
 
-### 4. Posts :: DAY 4 - 5
+5. Comments
 
-- Users can post on their profiles
-
-### 5. Friends and Likes :: DAY 5 - 6
-
-- Users can be friends with other users
-- Users can view a list of their friends
-- Users can post on friend's profiles
-- Users can like other user's posts
-
-### 6. Comments :: Day - 7
-
-- Users can comment on existing posts
-
-### 7. Newsfeed :: DAY 8 - 9
-
-- Users can see a living newsfeed from their social network
-- Users can search for friends and view their profiles
-
-### 8. Production README :: DAY 10
-
-### 9. Additional Functionality :: Post-Project
-
-- Delete User
-- Delete Friend
